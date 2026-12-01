@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rakha Hilmy Khairy – Portofolio</title>
+<style>
+:root{
+  --bg:#F4FAFC;--surface:#FFFFFF;--ink:#3B2F2B;--muted:#6C5953;--line:#CDE5EC;
+  --accent:#79C6DB;--link:#23788F;--panel:#2F8AA3;--sun:#E3A82B;--star:#E0A92E;--tint:#E6F4F8;
+  --mark:#FFF1A8;--markink:#4A3B00;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1B1512;--surface:#271E1A;--ink:#F4EBE5;--muted:#C2B2A8;--line:#43352F;
+    --accent:#79C6DB;--link:#8FD3E5;--panel:#79C6DB;--sun:#F0C25A;--star:#F0C25A;--tint:#24363B;
+    --mark:#5A4B0E;--markink:#FFF1A8;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1B1512;--surface:#271E1A;--ink:#F4EBE5;--muted:#C2B2A8;--line:#43352F;
+  --accent:#79C6DB;--link:#8FD3E5;--panel:#79C6DB;--sun:#F0C25A;--star:#F0C25A;--tint:#24363B;
+  --mark:#5A4B0E;--markink:#FFF1A8;color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+h1,h2,h3,h4{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:4px}
+.ribbon{height:8px;background:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+mark{background:var(--mark);color:var(--markink);padding:0 .25em;border-radius:3px}
+.clip{display:block;width:96px;height:32px}
+.tagrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.epithet{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-style:italic;color:var(--muted)}
+.kana{position:absolute;left:0;bottom:6px;z-index:0;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:800;font-size:clamp(2rem,8vw,5.2rem);line-height:1;white-space:nowrap;color:var(--accent);opacity:.18;pointer-events:none;user-select:none}
+.hero>div{position:relative;z-index:1}
+.hanshi{position:relative;background:#FBF3E4;color:#3B2F2B;border-color:#D9C7A8}
+.hanshi::before{content:"";position:absolute;top:-10px;left:50%;width:76px;height:20px;background:rgba(121,198,219,.6);transform:translateX(-50%) rotate(-3deg);border-radius:2px}
+.hanshi a{color:#23788F}
+li::marker{content:"★  ";color:var(--star)}
+
+/* hero */
+.hero{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:52px 0 44px}
+h1{font-size:clamp(2.3rem,6vw,3.9rem);line-height:1.05;margin:0 0 12px;letter-spacing:-.01em;font-weight:700}
+.role{font-size:1.15rem;color:var(--muted);margin:0 0 18px}
+.lead{max-width:34em;margin:0 0 24px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:var(--bg)}
+.demo{background:var(--surface);border:2px solid var(--line);border-radius:24px;padding:14px 16px 18px}
+.demo svg.scene{width:100%;height:auto;display:block}
+.demo label{display:block;font-size:.92rem;color:var(--muted);margin:2px 0 6px}
+.demo input[type=range]{width:100%;accent-color:var(--panel)}
+.readout{font-weight:700;margin:6px 0 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* sections */
+section{padding:40px 0;border-top:2px solid var(--line)}
+h2{font-size:1.75rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:38em}
+.project{background:var(--surface);border:2px solid var(--line);border-radius:24px;padding:26px}
+.project h3{font-size:1.3rem;margin:0 0 4px}
+.meta{color:var(--muted);margin:0 0 16px}
+.project ul{margin:0 0 6px;padding-left:1.4em}
+.project li{margin-bottom:8px}
+h4{margin:26px 0 10px;font-size:1.1rem}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.96rem}
+th{font-weight:700;background:var(--tint)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.skills h3{font-size:1.1rem;margin:0 0 6px}
+.skills p{margin:0;color:var(--muted)}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:24px;padding:22px 26px}
+.card p{margin:0}
+footer{padding:36px 0 48px;border-top:2px solid var(--line);color:var(--muted);font-size:.92rem}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding-top:36px}
+  .project{padding:20px}
+}
+
+/* views dan galeri */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0 0 6px}
+.shot{margin:0}
+.shot .slot{aspect-ratio:4/3;border:2px dashed var(--accent);border-radius:16px;display:grid;place-items:center;text-align:center;padding:12px;color:var(--muted);font-size:.92rem;background:var(--tint)}
+.shot img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block}
+.shot figcaption{font-size:.92rem;color:var(--muted);margin-top:8px}
+.view[hidden]{display:none}
+.navrow{display:flex;flex-wrap:wrap;gap:18px;margin:22px 0 0}
+.back{font-weight:600}
+.view>section:first-child{border-top:0;padding-top:48px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="bintang" viewBox="0 0 24 24"><polygon points="12,2 14.8,8.6 22,9.3 16.5,14 18.2,21 12,17.3 5.8,21 7.5,14 2,9.3 9.2,8.6"/></symbol>
+  <symbol id="daun" viewBox="-10 -8 20 16"><path d="M-8 0 C-4 -7 4 -7 9 0 C4 7 -4 7 -8 0Z"/><path d="M-8 0 L9 0" fill="none" stroke="rgba(0,0,0,.28)" stroke-width=".8"/></symbol>
+</svg>
+<div class="ribbon"></div>
+
+<div class="wrap">
+<div class="view" id="v-home">
+
+<header class="hero">
+  <span class="kana" aria-hidden="true">デアリングタクト</span>
+  <div>
+    <div class="tagrow"><svg class="clip" viewBox="0 0 96 32" aria-hidden="true"><rect x="2" y="2" width="92" height="28" rx="14" fill="var(--star)" stroke="var(--muted)" stroke-width="2"/><g fill="#FFFFFF"><use href="#bintang" x="9" y="4" width="24" height="24"/><use href="#bintang" x="36" y="4" width="24" height="24"/><use href="#bintang" x="63" y="4" width="24" height="24"/></g></svg><span class="epithet">Pure White Tiara</span></div>
+    <h1>Rakha Hilmy Khairy</h1>
+    <p class="role">Mahasiswa Sistem Komputer, IoT dan Embedded System</p>
+    <p class="lead">Saya membangun sistem IoT dari sensor sampai dashboard. Proyek terakhir saya adalah pemantau performa panel surya yang dilengkapi solar tracker dua sumbu, lengkap dengan firmware ESP32 dan dashboard web.</p>
+    <div class="links">
+      <a class="btn main" href="#proyek">Lihat proyek</a>
+      <a class="btn" href="#kontak">Hubungi saya</a>
+    </div>
+  </div>
+  <div class="demo">
+    <svg class="scene" viewBox="0 0 360 290" role="img" aria-label="Ilustrasi panel surya yang menghadap matahari mengikuti posisi matahari">
+      <polygon points="28,230 48,176 68,230" fill="var(--accent)" opacity=".55"/>
+      <polygon points="292,230 312,170 332,230" fill="var(--accent)" opacity=".55"/>
+      <path d="M30 230 A150 150 0 0 1 330 230" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="5 7"/>
+      <line x1="20" y1="230" x2="340" y2="230" stroke="var(--accent)" stroke-width="3"/>
+      <line id="ray" x1="120" y1="100" x2="180" y2="205" stroke="var(--sun)" stroke-width="2" stroke-dasharray="4 5" opacity=".85"/>
+      <circle id="sun" cx="105" cy="100" r="16" fill="var(--sun)"/>
+      <g id="daun-grup" aria-hidden="true">
+        <g><animateMotion path="M-20 70 C60 20 130 110 380 60" dur="11s" begin="-2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-35;45;-35" dur="3s" repeatCount="indefinite"/><use href="#daun" x="-10.0" y="-8.0" width="20.0" height="16.0" fill="var(--star)"/></g></g>
+        <g><animateMotion path="M-20 130 C70 90 150 170 380 110" dur="14s" begin="-7s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-35;45;-35" dur="2.6s" repeatCount="indefinite"/><use href="#daun" x="-12.0" y="-9.6" width="24.0" height="19.2" fill="var(--accent)"/></g></g>
+        <g><animateMotion path="M-20 40 C90 0 180 80 380 30" dur="9s" begin="-4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-35;45;-35" dur="3.4s" repeatCount="indefinite"/><use href="#daun" x="-9.0" y="-7.2" width="18.0" height="14.4" fill="var(--muted)"/></g></g>
+        <g><animateMotion path="M-20 170 C80 140 160 200 380 160" dur="16s" begin="-10s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-35;45;-35" dur="2.8s" repeatCount="indefinite"/><use href="#daun" x="-11.0" y="-8.8" width="22.0" height="17.6" fill="var(--star)"/></g></g>
+        <g><animateMotion path="M-20 100 C100 70 200 140 380 90" dur="12.5s" begin="-1s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-35;45;-35" dur="3.2s" repeatCount="indefinite"/><use href="#daun" x="-9.5" y="-7.6" width="19.0" height="15.2" fill="var(--accent)"/></g></g>
+      </g>
+      <line x1="180" y1="214" x2="180" y2="262" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/>
+      <rect x="160" y="258" width="40" height="8" rx="3" fill="var(--ink)"/>
+      <g id="panel" transform="translate(180 214) rotate(0)">
+        <rect x="-56" y="-8" width="112" height="12" rx="3" fill="var(--panel)"/>
+        <line x1="-19" y1="-8" x2="-19" y2="4" stroke="var(--surface)" stroke-width="1.5"/>
+        <line x1="19" y1="-8" x2="19" y2="4" stroke="var(--surface)" stroke-width="1.5"/>
+      </g>
+    </svg>
+    <label for="sudut">Geser untuk memindahkan matahari</label>
+    <input id="sudut" type="range" min="10" max="170" value="60" step="1">
+    <p class="readout" id="readout" aria-live="polite">Matahari 60°, panel mengikuti</p>
+  </div>
+</header>
+
+<section id="keahlian">
+  <h2>Keahlian</h2>
+  <p class="sub">Yang saya pakai langsung di proyek di atas.</p>
+  <div class="skills">
+    <div><h3>Firmware dan pemrograman</h3><p>C/C++ dengan Arduino framework, PHP, SQL, JavaScript dasar</p></div>
+    <div><h3>IoT dan elektronika</h3><p>ESP32, INA219, DS18B20, LDR, servo, komunikasi I2C, buck converter, SCC, wiring dan troubleshooting catu daya</p></div>
+    <div><h3>Web dan basis data</h3><p>PHP, MySQL, endpoint JSON, deploy lewat cPanel</p></div>
+  </div>
+</section>
+
+<section id="pendidikan">
+  <h2>Pendidikan</h2>
+  <p class="sub">Universitas Budi Luhur, S1 Sistem Komputer, IPK 3.67, lulus 2026.</p>
+</section>
+
+</div>
+
+<div class="view" id="v-proyek" hidden>
+<section>
+  <h2>Proyek</h2>
+  <p class="sub">Tugas akhir yang saya kerjakan dari perangkat keras sampai tampilan web.</p>
+  <article class="project">
+    <h3>Sistem Monitoring Performa Panel Surya Berbasis IoT dan Dual-Axis Solar Tracker</h3>
+    <p class="meta">Tugas Akhir, 2025 sampai 2026. ESP32, INA219, DS18B20, LDR, servo TD8120MG, PHP, MySQL</p>
+    <ul>
+      <li>Merakit solar tracker dua sumbu dengan empat sensor LDR dan servo TD8120MG. Arah panel mengikuti selisih cahaya antar-LDR.</li>
+      <li>Menulis firmware ESP32 non-blocking berbasis <code>millis()</code> yang membaca tegangan dan arus (INA219), suhu (DS18B20), dan menampilkannya di LCD I2C.</li>
+      <li>Menambah mode malam: saat cahaya di bawah ambang, servo dilepas dan lampu LCD dimatikan untuk menghemat daya.</li>
+      <li>Membangun dashboard web (PHP dan MySQL) yang menampilkan tegangan, arus, daya, suhu, dan intensitas cahaya secara realtime, plus status online/offline dan kondisi cuaca.</li>
+    </ul>
+
+    <h4>Dokumentasi</h4>
+    <!-- Ganti <div class="slot">...</div> dengan: <img src="foto/nama-file.jpg" alt="deskripsi gambar"> -->
+    <div class="gallery">
+      <figure class="shot"><div class="slot">Foto alat</div><figcaption>Solar tracker dua sumbu</figcaption></figure>
+      <figure class="shot"><div class="slot">Skema wiring</div><figcaption>Wiring ESP32, sensor, dan catu daya</figcaption></figure>
+      <figure class="shot"><div class="slot">Screenshot dashboard</div><figcaption>Dashboard monitoring realtime</figcaption></figure>
+    </div>
+
+    <h4>Masalah yang saya selesaikan</h4>
+    <div class="table">
+    <table>
+      <thead><tr><th>Masalah</th><th>Penyebab</th><th>Solusi</th></tr></thead>
+      <tbody>
+        <tr><td>ESP32 restart sendiri (brownout)</td><td>Tiga servo menarik arus puncak sampai sekitar 6 A, melebihi kemampuan LM2596 3 A</td><td>Ganti ke buck converter 9 A, ambil daya servo dari terminal load SCC, dan satukan semua GND</td></tr>
+        <tr><td>Pembacaan LDR mentok di sinar matahari langsung</td><td>ADC saturasi</td><td>Resistor pembagi 2,2 kΩ, koreksi baseline, dan oversampling 8 sampel</td></tr>
+        <tr><td>ESP32 sempat membeku saat motor bergerak</td><td>Stepper NEMA17 dengan delay yang memblokir program, torsi mekanik juga kurang</td><td>Ganti ke servo TD8120MG dan pakai arsitektur non-blocking</td></tr>
+        <tr><td>Dashboard error 502 di shared hosting</td><td>Subquery SQL bersarang terlalu berat</td><td>Pindahkan logika pemilihan data terbaik ke sisi PHP</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="meta" style="margin-top:16px"><mark>[Tambahkan hasil pengujian: misalnya selisih daya dibanding panel statis, atau tautan demo dan repo]</mark></p>
+  </article>
+  <p class="navrow"><a class="back" href="#beranda">Kembali ke beranda</a> <a class="back" href="#kontak">Hubungi saya</a></p>
+</section>
+</div>
+
+<div class="view" id="v-kontak" hidden>
+<section>
+  <h2>Hubungi saya</h2>
+  <p class="sub">Terbuka untuk magang atau pekerjaan awal karier di bidang IoT, sistem tertanam, atau pengembangan web.</p>
+  <div class="card hanshi">
+    <p>Email: <a href="mailto:rakhawugy@gmail.com">rakhawugy@gmail.com</a><br>GitHub: <mark>[tautan GitHub]</mark><br>LinkedIn: <a href="https://linkedin.com/in/rakha-hilmy-khairy-34a1b3450/">linkedin.com/in/rakha-hilmy-khairy-34a1b3450</a></p>
+  </div>
+  <p class="navrow"><a class="back" href="#beranda">Kembali ke beranda</a> <a class="back" href="#proyek">Lihat proyek</a></p>
+</section>
+</div>
+
+</div>
+<footer><div class="wrap">Rakha Hilmy Khairy. Warna tema terinspirasi Daring Tact dari Uma Musume: Pretty Derby.</div></footer>
+
+<script>
+(function(){
+  var s=document.getElementById('sudut'),sun=document.getElementById('sun'),
+      ray=document.getElementById('ray'),panel=document.getElementById('panel'),
+      out=document.getElementById('readout');
+  function update(){
+    var a=+s.value,r=a*Math.PI/180,x=180-150*Math.cos(r),y=230-150*Math.sin(r);
+    sun.setAttribute('cx',x.toFixed(1));sun.setAttribute('cy',y.toFixed(1));
+    ray.setAttribute('x1',x.toFixed(1));ray.setAttribute('y1',y.toFixed(1));
+    panel.setAttribute('transform','translate(180 214) rotate('+((a-90)*0.6).toFixed(1)+')');
+    out.textContent='Matahari '+a+'°, panel mengikuti';
+  }
+  s.addEventListener('input',update);update();
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){var lv=document.getElementById('daun-grup');if(lv)lv.style.display='none';}
+})();
+</script>
+<script>
+(function(){
+  var views={proyek:document.getElementById('v-proyek'),kontak:document.getElementById('v-kontak')},
+      home=document.getElementById('v-home');
+  function route(){
+    var n=location.hash.replace('#','');if(!views[n])n='';
+    home.hidden=n!=='';
+    Object.keys(views).forEach(function(k){views[k].hidden=k!==n});
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
